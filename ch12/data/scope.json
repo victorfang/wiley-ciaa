@@ -1,0 +1,31 @@
+{
+  "case_id": "PG_PUBLIC_001",
+  "creation_date": "2026-11-12",
+  "data_classification": "public_and_synthetic_only",
+  "as_of": "2026-11-12",
+  "bitcoin": {
+    "court_table_rows": 25,
+    "body_flow_seeds": 8,
+    "ofac_seeds": 4,
+    "full_history_status": "not_collected",
+    "independent_explorer_fixtures": 1
+  },
+  "ethereum": {
+    "verified_case_seeds": [],
+    "status": "NO_VERIFIED_SEED",
+    "scope": "No Ethereum identifier established in reviewed complaint/indictment and case sources. This is a corpus-limited finding."
+  },
+  "solana": {
+    "verified_case_seeds": [],
+    "status": "NO_VERIFIED_SEED",
+    "scope": "No Solana identifier established in reviewed primary case sources."
+  },
+  "limits": [
+    "Public-source inventory is not a complete PACER docket.",
+    "Original government PDF bytes were not archived: runtime outbound DNS unavailable.",
+    "Source-derived records and their hashes preserve this package, not original-source authenticity.",
+    "Diagram-only small intermediary address labels have not all been extracted.",
+    "Full Bitcoin transaction histories have not been collected or independently replayed.",
+    "No court-listed current government custody addresses inferred."
+  ]
+}

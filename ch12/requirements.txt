@@ -1,0 +1,8 @@
+## Cryptocurrency Investigation with Agentic AI, Victor Fang, 2026
+# Teaching lab. Python 3.11+.
+# ztagent is the security gateway (`import ztagent`).
+# openai-agents is the coordinator (`Agent`, `Runner`, `function_tool`).
+# cryptography 50 has no macOS x86_64 wheel. 46.0.5 does, including under Rosetta.
+cryptography==46.0.5
+ztagent==0.1.2
+openai-agents==0.26.0

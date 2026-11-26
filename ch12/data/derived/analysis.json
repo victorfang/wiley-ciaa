@@ -1,0 +1,8 @@
+{
+  "court_rows": 25,
+  "court_table_sum_btc": "127271.14901264",
+  "court_table_sum_satoshis": 12727114901264,
+  "court_clusters": 13,
+  "terminal_flow_btc": "61230.03",
+  "warning": "These are different measures. Do not add historical table holdings to aggregate flow totals. No live balance is computed."
+}

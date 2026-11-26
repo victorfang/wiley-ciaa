@@ -1,0 +1,14 @@
+[
+  {
+    "id": "D01",
+    "source_id": "G01",
+    "topic": "Cluster 1 amount comparison",
+    "table_value": "20452.85228",
+    "table_scope": "paragraph44; December2020 table",
+    "narrative_value": "20675.83",
+    "narrative_scope": "paragraph47(a); approximately; observation time not resolved here",
+    "difference_btc": "222.97772",
+    "resolution": "UNRESOLVED_SCOPE_OR_SOURCE_DIFFERENCE",
+    "instruction": "Retain both source values; request clarification; never silently repair the record."
+  }
+]

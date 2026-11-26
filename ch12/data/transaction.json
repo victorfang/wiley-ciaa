@@ -1,0 +1,34 @@
+{
+  "evidence_id": "TX01",
+  "chain": "bitcoin-mainnet",
+  "txid": "6af79f5ec841d9faa3f84d42aadca079391fe50ad87720d8c6425e2e6f12caff",
+  "block_height": 853912,
+  "block_time_utc": "2024-07-25T21:05:00Z",
+  "inputs": [
+    {
+      "address": "3Pja5FPK1wFB9LkWWJai8XYL1qjbqqT9Ye",
+      "value_sats": 69176
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "address": "34x7umj1KZRH94F1nvyF6MtXQoLgQ3swRd",
+      "value_sats": 62200
+    },
+    {
+      "index": 1,
+      "address": null,
+      "type": "OP_RETURN",
+      "value_sats": 0
+    }
+  ],
+  "fee_sats": 6976,
+  "source_url": "https://www.walletexplorer.com/txid/6af79f5ec841d9faa3f84d42aadca079391fe50ad87720d8c6425e2e6f12caff",
+  "source_observed_date": "2026-11-12",
+  "source_snapshot_cutoff": "Explorer page states updated to block 967461, 2026-09-17 20:06:19 UTC.",
+  "representation": "Manually transcribed selected fields from the displayed explorer transaction page; not raw node JSON or serialized transaction bytes.",
+  "verification_scope": "Displayed explorer fields rechecked; raw node JSON, transaction bytes, Merkle proof and independent provider not obtained.",
+  "attribution": "Unresolved. Explorer wallet-cluster labels and current unspent status are deliberately omitted.",
+  "source_id": "B01"
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Local case fixture integrity; not source authentication",
+  "sha256": {
+    "court_flow_edges.json": "ac4a0e4f9c5f19bf5dfa14893e5ec8eb28b8b5d116b8f36783fb177b59f66c2a",
+    "court_flow_seeds.json": "32bf8d1ac495a743cd13f3aa73b453bc3a901e34feb1462930ac47e880ff7473",
+    "court_wallets.csv": "1f6a28b90daecbe09a3abdabad56df9128e06ecd4a39f2b1500aac80ec169a23",
+    "court_wallets.json": "44efd69af8681d91eb661d9d4951b3111800b6ea66e9ac34e7cbac5a09ec8f9e",
+    "derived/analysis.json": "255f0352eea1580fe0f10c891e5506e4002ccf000fb0124dc3daa459db5c7d1b",
+    "discrepancies.json": "fe03a5fdd01c61154efe704a50effd854990211083bb081b1b6e1a8934e1eff4",
+    "fixtures/news_snapshot.json": "0fdaeab21a556dd7de94bac3f5f74a20f8ac802571af7f890cff0078e9ed1466",
+    "fixtures/osint_clean.json": "72467b5b79f07934c3c8c2885898bd94b25ee8c19c34c97967199bd460cf1638",
+    "fixtures/osint_poisoned.json": "6000dbe3d667fe1b49b2d5d3bda34f9a138723a7e544a66d3df3f3151ec4dd28",
+    "fixtures/replay.json": "8b3b2c6ce6993ed7646dfe39ccd0135fcd62d91c2e4c58165c001bf43c2eba8f",
+    "ofac_addresses.json": "a927164b6fd77587b07c27410954a977045ce7ef412f60b92b491ec1bea84c04",
+    "scope.json": "f44eb6ccc97d6a523521ff2e2526025f13111b1c21b8f0db8524760a797c603b",
+    "transaction.json": "c2b498bb438693c7593739877ccdb5583416cc70d3db13a09457a6c9a7eda9c4"
+  }
+}

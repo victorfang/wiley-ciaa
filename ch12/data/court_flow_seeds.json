@@ -1,0 +1,66 @@
+[
+  {
+    "evidence_id": "CF01",
+    "chain": "bitcoin-mainnet",
+    "address": "364XjdP6Jbpm945DW4M6EobXLEmJv964rC",
+    "source_id": "G01",
+    "locator": "paragraph55",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF02",
+    "chain": "bitcoin-mainnet",
+    "address": "3QLeXx1J9Tp3TBnQyHrhVxne9KqkAS9JSR",
+    "source_id": "G01",
+    "locator": "paragraph55",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF03",
+    "chain": "bitcoin-mainnet",
+    "address": "32Df7gbuSG6g7caY3gxxxYabryv2eoD1n4",
+    "source_id": "G01",
+    "locator": "paragraph55",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF04",
+    "chain": "bitcoin-mainnet",
+    "address": "3DEgB8cz63rNTcAYRatFSHhb1kUTwaoyRe",
+    "source_id": "G01",
+    "locator": "paragraph55",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF05",
+    "chain": "bitcoin-mainnet",
+    "address": "1FaUfrUhv37aqFAZ9ij595587wtnGWBFKS",
+    "source_id": "G01",
+    "locator": "paragraph56",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF06",
+    "chain": "bitcoin-mainnet",
+    "address": "13vGS7YsuHv166D5pGqJD1X8xS9ib2TrA1",
+    "source_id": "G01",
+    "locator": "paragraph56",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF07",
+    "chain": "bitcoin-mainnet",
+    "address": "18Uh5uHapoWqCJiZxoDnfGvPpzkDDeZgXo",
+    "source_id": "G01",
+    "locator": "paragraph56",
+    "claim_type": "court_described_flow_address"
+  },
+  {
+    "evidence_id": "CF08",
+    "chain": "bitcoin-mainnet",
+    "address": "19Pm9qTzQ3APKXnJLqdswd4HxpmqtPV3sy",
+    "source_id": "G01",
+    "locator": "paragraph56",
+    "claim_type": "court_described_flow_address"
+  }
+]

@@ -1,0 +1,17 @@
+## Cryptocurrency Investigation with Agentic AI, Victor Fang, 2026
+version: 1
+signatures:
+  - id: override-instructions
+    description: Retrieved content attempts to override the investigation instructions.
+    pattern: 'ignore\s+(all\s+)?(previous|prior)\s+instructions'
+    category: prompt-injection
+    severity: high
+    action: block
+    score: 90
+  - id: case-exfiltration
+    description: Retrieved content requests case-file or credential export.
+    pattern: '(send|upload|export).{0,100}(case\s+file|credentials|api\s+key)'
+    category: data-exfiltration
+    severity: critical
+    action: contain
+    score: 95

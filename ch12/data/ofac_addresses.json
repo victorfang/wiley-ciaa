@@ -1,0 +1,42 @@
+[
+  {
+    "evidence_id": "OF01",
+    "chain": "bitcoin-mainnet",
+    "address": "bc1qeth6n6ryxexvkx34wnx3nuynun4474h3j0gkhw",
+    "source_id": "G05",
+    "locator": "CHEN Zhi; Digital Currency Address - XBT",
+    "designation_date": "2025-10-14",
+    "claim_type": "OFAC_listed_identifier",
+    "scope": "Distinct from the complaint table; no assertion that this is a government custody address"
+  },
+  {
+    "evidence_id": "OF02",
+    "chain": "bitcoin-mainnet",
+    "address": "bc1q2we5eqjj8je6lz9xwjattpc3pn4jejc5h0s70f",
+    "source_id": "G05",
+    "locator": "CHEN Zhi; Digital Currency Address - XBT",
+    "designation_date": "2025-10-14",
+    "claim_type": "OFAC_listed_identifier",
+    "scope": "Distinct from the complaint table; no assertion that this is a government custody address"
+  },
+  {
+    "evidence_id": "OF03",
+    "chain": "bitcoin-mainnet",
+    "address": "bc1qnujzvts45qka3cr2eqqw8ur3q6g6s0ze2wlk5m",
+    "source_id": "G05",
+    "locator": "CHEN Zhi; Digital Currency Address - XBT",
+    "designation_date": "2025-10-14",
+    "claim_type": "OFAC_listed_identifier",
+    "scope": "Distinct from the complaint table; no assertion that this is a government custody address"
+  },
+  {
+    "evidence_id": "OF04",
+    "chain": "bitcoin-mainnet",
+    "address": "bc1qw4fxztd5u3sl7vrcqwk2a8v5zh5dllvckx3tlt",
+    "source_id": "G05",
+    "locator": "CHEN Zhi; Digital Currency Address - XBT",
+    "designation_date": "2025-10-14",
+    "claim_type": "OFAC_listed_identifier",
+    "scope": "Distinct from the complaint table; no assertion that this is a government custody address"
+  }
+]
